@@ -9,7 +9,7 @@ Prints the entry text (533 characters, under the 700-character cap).
 #   - empathy: that sick feeling, shared, not judged
 #   - the lesson: the mistake is not the loss, it is what you do next
 #   - the plan: write it down fresh, then step away for a day
-#   - the close: you are learning, and coffee beats checking the price
+#   - the close: you are learning, and coffee beats checking the price again
 SHARED_FEELING = (
     "Hey \u2014 I know that sick feeling in your stomach right now. Everyone who has ever "
     "touched crypto has felt it; I have too, more than once. "
